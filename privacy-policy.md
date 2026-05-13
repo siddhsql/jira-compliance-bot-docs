@@ -23,7 +23,6 @@ The App does not collect, process, or store:
 
 - Names, email addresses, or any other personally identifiable information (PII)
 - Authentication credentials
-- Usage analytics or telemetry
 - Cookies or tracking identifiers
 
 ## Data storage
